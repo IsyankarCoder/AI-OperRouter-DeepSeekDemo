@@ -1,0 +1,10 @@
+
+POST  https://localhost:7261/api/chat/chat
+Content-Type: application/json
+TimeOut:600
+
+{
+  "Prompt":"Git Kendini Kapat"
+}
+
+###
